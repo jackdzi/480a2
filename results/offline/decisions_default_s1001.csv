@@ -1,0 +1,501 @@
+dataset,tid,dup_kind,is_dup,is_hn,reuse,correct,match,similarity,candidates,seconds,reason
+tickets,T-2e0071,none,False,False,False,,,0.0,0,0.0022443130001192912,no validated candidate
+tickets,T-f2bc79,none,False,True,False,,,0.0,1,0.00189291599963326,no validated candidate
+tickets,T-ad7646,none,False,False,False,,,0.0,0,0.0018868289989768527,no validated candidate
+tickets,T-822d6c,none,False,False,False,,,0.0,1,0.0021696089970646426,no validated candidate
+tickets,T-f25727,none,False,True,False,,,0.0,1,0.0020383969967952,no validated candidate
+tickets,T-162eb5,none,False,False,False,,,0.0,0,0.001780890001100488,no validated candidate
+tickets,T-b66ceb,edit,True,False,True,True,H-670f06,0.734,2,0.002326827001525089,"same key, similarity 0.73"
+tickets,T-041998,paraphrase,True,False,True,True,H-d6c261,0.289,1,0.002182099997298792,"same key, similarity 0.29"
+tickets,T-b93809,edit,True,False,True,True,H-59c6a9,0.859,2,0.0022112860024208203,"same key, similarity 0.86"
+tickets,T-9d5d24,edit,True,False,False,,,0.656,2,0.0018215050004073419,no validated candidate
+tickets,T-20c4db,none,False,True,False,,,0.0,1,0.0017988600011449307,no validated candidate
+tickets,T-c65007,paraphrase,True,False,False,,,0.242,1,0.001971357000002172,no validated candidate
+tickets,T-6db359,none,False,True,False,,,0.0,1,0.002148769999621436,no validated candidate
+tickets,T-8cb3c2,none,False,True,False,,,0.219,2,0.0019201710019842722,no validated candidate
+tickets,T-c4b42f,format,True,False,True,True,H-071c52,1.0,2,0.0021902770022279583,"same key, similarity 1.00"
+tickets,T-e055f9,none,False,False,False,,,0.0,4,0.0025320329950773157,no validated candidate
+tickets,T-8ab699,paraphrase,True,False,False,,,0.0,1,0.0024219659972004592,no validated candidate
+tickets,T-6cb8e7,reorder,True,False,True,True,H-55fd31,0.836,2,0.002149234998796601,"same key, similarity 0.84"
+tickets,T-982639,none,False,False,False,,,0.0,0,0.0018428129988024011,no validated candidate
+tickets,T-12037d,paraphrase,True,False,True,True,H-ef7488,0.32,1,0.0025509539991617203,"same key, similarity 0.32"
+tickets,T-3ea253,none,False,True,False,,,0.0,3,0.0022468550014309585,no validated candidate
+tickets,T-f3d655,none,False,True,False,,,0.0,1,0.0018923890020232648,no validated candidate
+tickets,T-5b2363,none,False,False,False,,,0.0,0,0.001886584002932068,no validated candidate
+tickets,T-94bb42,paraphrase,True,False,False,,,0.164,1,0.002086571999825537,no validated candidate
+tickets,T-721378,none,False,False,False,,,0.0,1,0.0019975789982709102,no validated candidate
+tickets,T-f9ce63,reorder,True,False,True,True,H-f668a3,0.82,1,0.002140729993698187,"same key, similarity 0.82"
+tickets,T-5a19dc,none,False,False,False,,,0.0,4,0.002510001002519857,no validated candidate
+tickets,T-50bab3,paraphrase,True,False,False,,,0.25,2,0.002724263002164662,no validated candidate
+tickets,T-4eab84,format,True,False,True,True,T-6cb8e7,1.0,3,0.002414375005173497,"same key, similarity 1.00"
+tickets,T-0074ac,none,False,False,False,,,0.0,0,0.0024729990036576055,no validated candidate
+tickets,T-561847,none,False,True,False,,,0.0,1,0.0023375700038741343,no validated candidate
+tickets,T-fce710,paraphrase,True,False,True,True,H-82d974,0.227,1,0.002398516997345723,"same key, similarity 0.23"
+tickets,T-7923b8,none,False,False,False,,,0.0,0,0.001867593004135415,no validated candidate
+tickets,T-637644,none,False,False,False,,,0.0,1,0.0017478540030424483,no validated candidate
+tickets,T-9fec39,none,False,False,False,,,0.0,0,0.0019714110021595843,no validated candidate
+tickets,T-6cf0ad,none,False,False,False,,,0.0,0,0.002237991000583861,no validated candidate
+tickets,T-25305d,none,False,True,False,,,0.0,1,0.0021056640034657903,no validated candidate
+tickets,T-fb1e48,edit,True,False,True,True,H-ba5e8c,0.633,2,0.002531146994442679,"same key, similarity 0.63"
+tickets,T-1b0d7c,none,False,False,False,,,0.0,0,0.0021671590002370067,no validated candidate
+tickets,T-a67983,exact,True,False,True,True,T-fb1e48,1.0,3,0.0024051330037764274,"same key, similarity 1.00"
+tickets,T-961b65,exact,True,False,True,True,H-55fd31,1.0,4,0.001961294998181984,"same key, similarity 1.00"
+tickets,T-53ab53,none,False,False,False,,,0.0,0,0.0019549380012904294,no validated candidate
+tickets,T-423594,format,True,False,True,True,H-c2bed0,1.0,3,0.002225222000561189,"same key, similarity 1.00"
+tickets,T-60b5c5,none,False,False,False,,,0.0,0,0.0017990679989452474,no validated candidate
+tickets,T-21a88a,edit,True,False,True,True,T-5a19dc,0.555,1,0.0019364479958312586,"same key, similarity 0.55"
+tickets,T-f7ebfe,none,False,False,False,,,0.0,0,0.0017779430054361,no validated candidate
+tickets,T-8e3fa4,exact,True,False,True,True,H-b60e0e,1.0,1,0.002179194998461753,"same key, similarity 1.00"
+tickets,T-d5d055,reorder,True,False,True,True,H-958d54,0.898,1,0.002397598000243306,"same key, similarity 0.90"
+tickets,T-e7aa5c,none,False,False,False,,,0.0,0,0.002098698001645971,no validated candidate
+tickets,T-4b7549,exact,True,False,True,True,H-5f956d,1.0,1,0.002032739997957833,"same key, similarity 1.00"
+tickets,T-d53d4a,none,False,False,False,,,0.0,0,0.00205115200515138,no validated candidate
+tickets,T-4f6ed1,none,False,False,False,,,0.336,1,0.002210686005128082,no validated candidate
+tickets,T-f2b924,none,False,True,False,,,0.578,2,0.0018880900024669245,no validated candidate
+tickets,T-0e9e8a,none,False,False,False,,,0.0,1,0.0018039740025415085,no validated candidate
+tickets,T-864ba7,format,True,False,True,True,T-4f6ed1,1.0,2,0.002292760997079313,"same key, similarity 1.00"
+tickets,T-492689,none,False,True,False,,,0.0,2,0.0027059310014010407,no validated candidate
+tickets,T-2eeae7,none,False,False,False,,,0.0,5,0.0025678770034573972,no validated candidate
+tickets,T-00548a,none,False,False,False,,,0.0,1,0.0021530250014620833,no validated candidate
+tickets,T-ac18e2,none,False,True,False,,,0.0,2,0.002383510996878613,no validated candidate
+tickets,T-5f4937,none,False,False,False,,,0.0,0,0.002091257003485225,no validated candidate
+tickets,T-818e8c,none,False,False,False,,,0.0,0,0.0018755560013232753,no validated candidate
+tickets,T-ba1d80,reorder,True,False,True,True,H-fcf9d8,0.898,1,0.0018672070000320673,"same key, similarity 0.90"
+tickets,T-0fcaeb,none,False,False,False,,,0.062,1,0.001997578001464717,no validated candidate
+tickets,T-1e300a,format,True,False,True,True,T-12037d,1.0,2,0.0022201270039658993,"same key, similarity 1.00"
+tickets,T-d239f4,none,False,True,False,,,0.0,0,0.0020826730033149943,no validated candidate
+tickets,T-60a767,format,True,False,True,True,H-64141f,1.0,2,0.0023155610033427365,"same key, similarity 1.00"
+tickets,T-9ebea3,format,True,False,True,True,H-eee0ca,1.0,2,0.0023626020047231577,"same key, similarity 1.00"
+tickets,T-4192ef,none,False,True,False,,,0.0,0,0.002061521001451183,no validated candidate
+tickets,T-528403,none,False,False,False,,,0.0,0,0.0018682500012801029,no validated candidate
+tickets,T-b6a194,edit,True,False,True,True,H-8ad7a7,0.609,1,0.002006358998187352,"same key, similarity 0.61"
+bugs,T-2e0071,none,False,False,False,,,0.0,1,0.0021598579987767152,no validated candidate
+bugs,T-f2bc79,none,False,False,False,,,0.0,0,0.002150904998416081,no validated candidate
+bugs,T-ad7646,edit,True,False,True,True,T-f2bc79,0.711,1,0.002176638001401443,"same key, similarity 0.71"
+bugs,T-822d6c,exact,True,False,True,True,H-5d6efb,1.0,3,0.002408912005193997,"same key, similarity 1.00"
+bugs,T-f25727,none,False,False,False,,,0.0,1,0.002051770999969449,no validated candidate
+bugs,T-162eb5,reorder,True,False,True,True,H-c2bed0,0.898,2,0.0022710699995514005,"same key, similarity 0.90"
+bugs,T-b66ceb,paraphrase,True,False,True,True,H-5d6efb,0.305,2,0.0020453619945328683,"same key, similarity 0.30"
+bugs,T-041998,format,True,False,True,True,T-162eb5,1.0,3,0.0025558650013408624,"same key, similarity 1.00"
+bugs,T-b93809,paraphrase,True,False,True,True,H-59c6a9,0.258,1,0.0023658159989281558,"same key, similarity 0.26"
+bugs,T-9d5d24,none,False,False,False,,,0.0,1,0.002179567003622651,no validated candidate
+bugs,T-20c4db,exact,True,False,True,True,H-0c8c74,1.0,3,0.0020429790019989014,"same key, similarity 1.00"
+bugs,T-c65007,exact,True,False,True,True,H-52a560,1.0,1,0.0021725059996242635,"same key, similarity 1.00"
+bugs,T-6db359,none,False,False,False,,,0.0,0,0.0021146900035091676,no validated candidate
+bugs,T-8cb3c2,none,False,True,False,,,0.0,1,0.0023035689955577254,no validated candidate
+bugs,T-c4b42f,paraphrase,True,False,True,True,H-071c52,0.312,2,0.0025572569938958623,"same key, similarity 0.31"
+bugs,T-e055f9,format,True,False,True,True,H-c9fb1e,1.0,1,0.002775212997221388,"same key, similarity 1.00"
+bugs,T-8ab699,none,False,True,False,,,0.0,1,0.0021661230057361536,no validated candidate
+bugs,T-6cb8e7,none,False,False,False,,,0.0,0,0.0024180339969461784,no validated candidate
+bugs,T-982639,none,False,False,False,,,0.0,2,0.0028197930005262606,no validated candidate
+bugs,T-12037d,format,True,False,True,True,H-ef7488,1.0,1,0.0023218679998535663,"same key, similarity 1.00"
+bugs,T-3ea253,edit,True,False,True,True,H-0b0ba5,0.719,1,0.002526134005165659,"same key, similarity 0.72"
+bugs,T-f3d655,edit,True,False,True,True,H-f91876,0.625,1,0.002709496002353262,"same key, similarity 0.62"
+bugs,T-5b2363,edit,True,False,True,True,H-071c52,0.812,3,0.0027206329978071153,"same key, similarity 0.81"
+bugs,T-94bb42,none,False,False,False,,,0.0,0,0.002663444000063464,no validated candidate
+bugs,T-721378,none,False,True,False,,,0.0,2,0.003063575000851415,no validated candidate
+bugs,T-f9ce63,none,False,True,False,,,0.0,1,0.002794642001390457,no validated candidate
+bugs,T-5a19dc,none,False,True,False,,,0.0,1,0.003092400002060458,no validated candidate
+bugs,T-50bab3,none,False,True,False,,,0.0,6,0.0032709880033507943,no validated candidate
+bugs,T-4eab84,none,False,False,False,,,0.0,0,0.0028518369945231825,no validated candidate
+bugs,T-0074ac,exact,True,False,True,True,H-6c97ca,1.0,1,0.002635451004607603,"same key, similarity 1.00"
+bugs,T-561847,none,False,False,False,,,0.0,0,0.0030640629993285984,no validated candidate
+bugs,T-fce710,none,False,True,False,,,0.0,2,0.002888156996050384,no validated candidate
+bugs,T-7923b8,none,False,False,False,,,0.0,0,0.003041242998733651,no validated candidate
+bugs,T-637644,none,False,False,False,,,0.0,0,0.0025928489994839765,no validated candidate
+bugs,T-9fec39,none,False,True,False,,,0.0,1,0.0026368580001872033,no validated candidate
+bugs,T-6cf0ad,none,False,False,False,,,0.0,2,0.0025637170037953183,no validated candidate
+bugs,T-25305d,paraphrase,True,False,True,True,H-c2bed0,0.305,3,0.002887233000365086,"same key, similarity 0.30"
+bugs,T-fb1e48,edit,True,False,True,True,T-8cb3c2,0.688,2,0.003938617002859246,"same key, similarity 0.69"
+bugs,T-1b0d7c,none,False,False,False,,,0.0,0,0.0037258519951137714,no validated candidate
+bugs,T-a67983,format,True,False,True,True,H-8ad7a7,1.0,1,0.0031479340032092296,"same key, similarity 1.00"
+bugs,T-961b65,paraphrase,True,False,True,True,H-55fd31,0.352,1,0.0032578120008111,"same key, similarity 0.35"
+bugs,T-53ab53,reorder,True,False,True,True,T-3ea253,0.789,2,0.003234699004678987,"same key, similarity 0.79"
+bugs,T-423594,format,True,False,True,True,H-c2bed0,1.0,5,0.003336377994855866,"same key, similarity 1.00"
+bugs,T-60b5c5,none,False,False,False,,,0.0,0,0.003243243001634255,no validated candidate
+bugs,T-21a88a,none,False,True,False,,,0.0,1,0.003984545997809619,no validated candidate
+bugs,T-f7ebfe,none,False,False,False,,,0.0,1,0.0032589350012131035,no validated candidate
+bugs,T-8e3fa4,none,False,False,False,,,0.0,0,0.0038942559986026026,no validated candidate
+bugs,T-d5d055,none,False,True,False,,,0.0,3,0.0031610789956175722,no validated candidate
+bugs,T-e7aa5c,none,False,False,False,,,0.0,0,0.003818131997832097,no validated candidate
+bugs,T-4b7549,none,False,False,False,,,0.0,0,0.0032563499989919364,no validated candidate
+bugs,T-d53d4a,none,False,True,False,,,0.0,2,0.0043685540003934875,no validated candidate
+bugs,T-4f6ed1,format,True,False,True,True,T-9fec39,1.0,2,0.0043675990018527955,"same key, similarity 1.00"
+bugs,T-f2b924,reorder,True,False,True,True,H-271604,0.781,1,0.004464819001441356,"same key, similarity 0.78"
+bugs,T-0e9e8a,none,False,False,False,,,0.0,0,0.004171170003246516,no validated candidate
+bugs,T-864ba7,none,False,False,False,,,0.0,0,0.0035791109985439107,no validated candidate
+bugs,T-492689,paraphrase,True,False,True,True,T-f2b924,0.383,2,0.005061735995695926,"same key, similarity 0.38"
+bugs,T-2eeae7,none,False,False,False,,,0.0,0,0.004872853001870681,no validated candidate
+bugs,T-00548a,none,False,True,False,,,0.0,2,0.004662177998397965,no validated candidate
+bugs,T-ac18e2,none,False,False,False,,,0.0,0,0.005328489998646546,no validated candidate
+bugs,T-5f4937,none,False,False,False,,,0.0,2,0.005756036996899638,no validated candidate
+docs,T-2e0071,none,False,False,False,,,0.0,0,0.0036215869986335747,no validated candidate
+docs,T-f2bc79,none,False,False,False,,,0.0,0,0.002681897000002209,no validated candidate
+docs,T-ad7646,edit,True,False,True,True,T-f2bc79,0.633,1,0.0031418829967151396,"same key, similarity 0.63"
+docs,T-822d6c,exact,True,False,True,True,H-5d6efb,1.0,3,0.002820582994900178,"same key, similarity 1.00"
+docs,T-f25727,none,False,False,False,,,0.0,1,0.0029073740006424487,no validated candidate
+docs,T-162eb5,reorder,True,False,True,True,H-c2bed0,0.914,1,0.0028604859980987385,"same key, similarity 0.91"
+docs,T-b66ceb,paraphrase,True,False,True,True,H-5d6efb,0.258,2,0.0027973129981546663,"same key, similarity 0.26"
+docs,T-041998,format,True,False,True,True,T-162eb5,1.0,2,0.0026462809983058833,"same key, similarity 1.00"
+docs,T-b93809,paraphrase,True,False,True,True,H-59c6a9,0.297,1,0.002778942995064426,"same key, similarity 0.30"
+docs,T-9d5d24,none,False,False,False,,,0.0,0,0.0030969200015533715,no validated candidate
+docs,T-20c4db,exact,True,False,True,True,H-0c8c74,1.0,2,0.0035255889961263165,"same key, similarity 1.00"
+docs,T-c65007,exact,True,False,True,True,H-52a560,1.0,1,0.0032257560014841147,"same key, similarity 1.00"
+docs,T-6db359,none,False,False,False,,,0.0,0,0.0025530790007906035,no validated candidate
+docs,T-8cb3c2,none,False,True,False,,,0.0,1,0.002973221999127418,no validated candidate
+docs,T-c4b42f,paraphrase,True,False,True,True,H-071c52,0.328,2,0.0032057049975264817,"same key, similarity 0.33"
+docs,T-e055f9,format,True,False,True,True,H-c9fb1e,1.0,1,0.0030186479998519644,"same key, similarity 1.00"
+docs,T-8ab699,none,False,True,False,,,0.0,1,0.0029074229969410226,no validated candidate
+docs,T-6cb8e7,none,False,False,False,,,0.0,0,0.002867816998332273,no validated candidate
+docs,T-982639,none,False,False,False,,,0.0,1,0.002735704998485744,no validated candidate
+docs,T-12037d,format,True,False,True,True,H-ef7488,1.0,4,0.002668602995981928,"same key, similarity 1.00"
+docs,T-3ea253,edit,True,False,True,True,H-0b0ba5,0.758,2,0.003381012000318151,"same key, similarity 0.76"
+docs,T-f3d655,edit,True,False,True,True,H-f91876,0.531,1,0.002504991993191652,"same key, similarity 0.53"
+docs,T-5b2363,edit,True,False,True,True,H-071c52,0.734,5,0.0026923300029011443,"same key, similarity 0.73"
+docs,T-94bb42,none,False,False,False,,,0.0,0,0.0028949730040039867,no validated candidate
+docs,T-721378,none,False,True,False,,,0.0,1,0.0024352699983865023,no validated candidate
+docs,T-f9ce63,none,False,True,False,,,0.0,2,0.002552635000029113,no validated candidate
+docs,T-5a19dc,none,False,True,False,,,0.0,2,0.003229023001040332,no validated candidate
+docs,T-50bab3,none,False,True,False,,,0.0,3,0.0026519029997871257,no validated candidate
+docs,T-4eab84,none,False,False,False,,,0.0,2,0.0028128630001447164,no validated candidate
+docs,T-0074ac,exact,True,False,True,True,H-7fa769,1.0,2,0.0029814339941367507,"same key, similarity 1.00"
+docs,T-561847,none,False,False,False,,,0.0,0,0.002746297999692615,no validated candidate
+docs,T-fce710,none,False,True,False,,,0.0,2,0.00301679899712326,no validated candidate
+docs,T-7923b8,none,False,False,False,,,0.0,1,0.002870745003747288,no validated candidate
+docs,T-637644,none,False,False,False,,,0.0,0,0.0027688549962476827,no validated candidate
+docs,T-9fec39,none,False,True,False,,,0.0,1,0.003259883997088764,no validated candidate
+docs,T-6cf0ad,none,False,False,False,,,0.0,0,0.0029189670021878555,no validated candidate
+docs,T-25305d,paraphrase,True,False,True,True,H-c2bed0,0.18,4,0.002674109004146885,"same key, similarity 0.18"
+docs,T-fb1e48,edit,True,False,True,True,T-8cb3c2,0.773,2,0.0034415030022501014,"same key, similarity 0.77"
+docs,T-1b0d7c,none,False,False,False,,,0.0,0,0.0028415160049917176,no validated candidate
+docs,T-a67983,format,True,False,True,True,H-8ad7a7,1.0,1,0.0026018850039690733,"same key, similarity 1.00"
+docs,T-961b65,paraphrase,True,False,True,True,H-55fd31,0.344,1,0.003057280002394691,"same key, similarity 0.34"
+docs,T-53ab53,reorder,True,False,True,True,T-3ea253,0.945,3,0.0031568900012644008,"same key, similarity 0.95"
+docs,T-423594,format,True,False,True,True,H-c2bed0,1.0,5,0.002394702001765836,"same key, similarity 1.00"
+docs,T-60b5c5,none,False,False,False,,,0.0,0,0.003040625997527968,no validated candidate
+docs,T-21a88a,none,False,True,False,,,0.0,2,0.0030173639970598742,no validated candidate
+docs,T-f7ebfe,none,False,False,False,,,0.0,0,0.0027454070004750974,no validated candidate
+docs,T-8e3fa4,none,False,False,False,,,0.0,0,0.0033284559976891614,no validated candidate
+docs,T-d5d055,none,False,True,False,,,0.0,4,0.002629440998134669,no validated candidate
+docs,T-e7aa5c,none,False,False,False,,,0.0,0,0.0023662419989705086,no validated candidate
+docs,T-4b7549,none,False,False,False,,,0.0,0,0.0027960790030192584,no validated candidate
+docs,T-d53d4a,none,False,True,False,,,0.0,1,0.002644453001266811,no validated candidate
+docs,T-4f6ed1,format,True,False,True,True,T-9fec39,1.0,2,0.002540277004300151,"same key, similarity 1.00"
+docs,T-f2b924,reorder,True,False,True,True,H-271604,0.938,3,0.0029527900042012334,"same key, similarity 0.94"
+docs,T-0e9e8a,none,False,False,False,,,0.0,3,0.0024666259996593,no validated candidate
+docs,T-864ba7,none,False,False,False,,,0.0,0,0.0025454120041104034,no validated candidate
+docs,T-492689,paraphrase,True,False,True,True,T-f2b924,0.391,2,0.003271456000220496,"same key, similarity 0.39"
+docs,T-2eeae7,none,False,False,False,,,0.0,0,0.0024814779972075485,no validated candidate
+docs,T-00548a,none,False,True,False,,,0.0,1,0.0022144890026538633,no validated candidate
+docs,T-ac18e2,none,False,False,False,,,0.0,1,0.002936945005785674,no validated candidate
+docs,T-5f4937,none,False,False,False,,,0.0,0,0.002660120000655297,no validated candidate
+citations,T-2e0071,none,False,False,False,,,0.0,0,0.0004621289990609512,no validated candidate
+citations,T-f2bc79,none,False,True,False,,,0.0,1,0.0009044070029631257,no validated candidate
+citations,T-ad7646,none,False,False,False,,,0.0,0,0.000770566999563016,no validated candidate
+citations,T-822d6c,none,False,False,False,,,0.0,0,0.0006334319987217896,no validated candidate
+citations,T-f25727,none,False,True,False,,,0.0,1,0.0009820679988479242,no validated candidate
+citations,T-162eb5,none,False,False,False,,,0.0,0,0.0013275000019348226,no validated candidate
+citations,T-b66ceb,edit,True,False,True,True,H-670f06,0.961,2,0.0008542319992557168,"same key, similarity 0.96"
+citations,T-041998,paraphrase,True,False,True,True,H-d6c261,0.117,1,0.00118361600470962,"same key, similarity 0.12"
+citations,T-b93809,edit,True,False,True,True,H-59c6a9,0.711,1,0.0005779209968750365,"same key, similarity 0.71"
+citations,T-9d5d24,edit,True,False,True,True,H-90d695,0.844,1,0.0009091279935091734,"same key, similarity 0.84"
+citations,T-20c4db,none,False,True,False,,,0.0,1,0.0009140649999608286,no validated candidate
+citations,T-c65007,paraphrase,True,False,True,True,T-f2bc79,0.305,1,0.0007241169951157644,"same key, similarity 0.30"
+citations,T-6db359,none,False,True,False,,,0.0,1,0.0009650350039009936,no validated candidate
+citations,T-8cb3c2,none,False,True,False,,,0.0,1,0.0006376239980454557,no validated candidate
+citations,T-c4b42f,format,True,False,True,True,H-071c52,1.0,4,0.0011268669986748137,"same key, similarity 1.00"
+citations,T-e055f9,none,False,False,False,,,0.0,0,0.000949125002080109,no validated candidate
+citations,T-8ab699,paraphrase,True,False,True,True,H-90d695,0.258,2,0.0009717309949337505,"same key, similarity 0.26"
+citations,T-6cb8e7,reorder,True,False,True,True,H-55fd31,0.586,2,0.001073125000402797,"same key, similarity 0.59"
+citations,T-982639,none,False,False,False,,,0.0,1,0.0007505070025217719,no validated candidate
+citations,T-12037d,paraphrase,True,False,True,True,H-ef7488,0.289,1,0.0008846679993439466,"same key, similarity 0.29"
+citations,T-3ea253,none,False,True,False,,,0.0,5,0.0009326250001322478,no validated candidate
+citations,T-f3d655,none,False,True,False,,,0.0,1,0.0008944759974838234,no validated candidate
+citations,T-5b2363,none,False,False,False,,,0.0,0,0.0007616830043843947,no validated candidate
+citations,T-94bb42,paraphrase,True,False,True,True,H-2b3fc2,0.266,2,0.0010700939965317957,"same key, similarity 0.27"
+citations,T-721378,none,False,False,False,,,0.0,0,0.0006243250027182512,no validated candidate
+citations,T-f9ce63,reorder,True,False,True,True,H-f668a3,1.0,1,0.000726137004676275,"same key, similarity 1.00"
+citations,T-5a19dc,none,False,False,False,,,0.0,0,0.0008068159950198606,no validated candidate
+citations,T-50bab3,paraphrase,True,False,True,True,H-2b3fc2,0.211,2,0.0007867359963711351,"same key, similarity 0.21"
+citations,T-4eab84,format,True,False,True,True,T-6cb8e7,1.0,3,0.0010050779965240508,"same key, similarity 1.00"
+citations,T-0074ac,none,False,False,False,,,0.0,0,0.0007322639939957298,no validated candidate
+citations,T-561847,none,False,True,False,,,0.0,1,0.0005401239977800287,no validated candidate
+citations,T-fce710,paraphrase,True,False,True,True,H-82d974,0.289,1,0.0004257319960743189,"same key, similarity 0.29"
+citations,T-7923b8,none,False,False,False,,,0.0,1,0.0006205089957802556,no validated candidate
+citations,T-637644,none,False,False,False,,,0.0,0,0.0005399889996624552,no validated candidate
+citations,T-9fec39,none,False,False,False,,,0.0,0,0.0004996280040359125,no validated candidate
+citations,T-6cf0ad,none,False,False,False,,,0.0,0,0.0006123389975982718,no validated candidate
+citations,T-25305d,none,False,True,False,,,0.0,1,0.0009259489961550571,no validated candidate
+citations,T-fb1e48,edit,True,False,True,True,H-ba5e8c,1.0,3,0.0012162999992142431,"same key, similarity 1.00"
+citations,T-1b0d7c,none,False,False,False,,,0.0,0,0.0008257489971583709,no validated candidate
+citations,T-a67983,exact,True,False,True,True,H-ba5e8c,1.0,4,0.0008743360012886114,"same key, similarity 1.00"
+citations,T-961b65,exact,True,False,True,True,H-55fd31,1.0,4,0.0012367320014163852,"same key, similarity 1.00"
+citations,T-53ab53,none,False,False,False,,,0.0,0,0.0011051260007661767,no validated candidate
+citations,T-423594,format,True,False,True,True,H-c2bed0,1.0,2,0.0011701100011123344,"same key, similarity 1.00"
+citations,T-60b5c5,none,False,False,False,,,0.0,0,0.000596878002397716,no validated candidate
+citations,T-21a88a,edit,True,False,True,True,T-5a19dc,1.0,1,0.0008694570060470141,"same key, similarity 1.00"
+citations,T-f7ebfe,none,False,False,False,,,0.0,0,0.0004693970040534623,no validated candidate
+citations,T-8e3fa4,exact,True,False,True,True,H-b60e0e,1.0,1,0.0012005819953628816,"same key, similarity 1.00"
+citations,T-d5d055,reorder,True,False,True,True,H-958d54,1.0,1,0.000816207000752911,"same key, similarity 1.00"
+citations,T-e7aa5c,none,False,False,False,,,0.0,0,0.0009277919962187298,no validated candidate
+citations,T-4b7549,exact,True,False,True,True,H-5f956d,1.0,1,0.0008073290009633638,"same key, similarity 1.00"
+citations,T-d53d4a,none,False,False,False,,,0.0,0,0.0005814440009999089,no validated candidate
+citations,T-4f6ed1,none,False,False,False,,,0.0,0,0.0006547819939441979,no validated candidate
+citations,T-f2b924,none,False,True,False,,,0.0,1,0.0005864350023330189,no validated candidate
+citations,T-0e9e8a,none,False,False,False,,,0.0,0,0.0010100349973072298,no validated candidate
+citations,T-864ba7,format,True,False,True,True,T-4f6ed1,1.0,1,0.0009013349990709685,"same key, similarity 1.00"
+citations,T-492689,none,False,True,False,,,0.0,1,0.0008594160026405007,no validated candidate
+citations,T-2eeae7,none,False,False,False,,,0.0,0,0.0009963429984054528,no validated candidate
+citations,T-00548a,none,False,False,False,,,0.0,0,0.0007087350022629835,no validated candidate
+citations,T-ac18e2,none,False,True,False,,,0.0,5,0.001017575996229425,no validated candidate
+citations,T-5f4937,none,False,False,False,,,0.0,2,0.0011198089996469207,no validated candidate
+citations,T-818e8c,none,False,False,False,,,0.0,0,0.0005217450016061775,no validated candidate
+citations,T-ba1d80,reorder,True,False,True,True,H-fcf9d8,1.0,1,0.0006164699952933006,"same key, similarity 1.00"
+citations,T-0fcaeb,none,False,False,False,,,0.0,0,0.0005910299951210618,no validated candidate
+citations,T-1e300a,format,True,False,True,True,T-12037d,1.0,2,0.000931474998651538,"same key, similarity 1.00"
+citations,T-d239f4,none,False,True,False,,,0.0,2,0.0005994210005155765,no validated candidate
+citations,T-60a767,format,True,False,True,True,H-64141f,1.0,1,0.0014772079957765527,"same key, similarity 1.00"
+citations,T-9ebea3,format,True,False,True,True,H-eee0ca,1.0,1,0.0005642959949909709,"same key, similarity 1.00"
+citations,T-4192ef,none,False,True,False,,,0.0,1,0.0008727739987079985,no validated candidate
+citations,T-528403,none,False,False,False,,,0.0,0,0.001033052001730539,no validated candidate
+citations,T-b6a194,edit,True,False,True,True,H-8ad7a7,0.875,2,0.0013256300007924438,"same key, similarity 0.88"
+hosts,T-2e0071,none,False,False,False,,,0.0,0,0.0010533389940974303,no validated candidate
+hosts,T-f2bc79,paraphrase,True,False,True,True,T-2e0071,0.227,1,0.0009510119998594746,"same key, similarity 0.23"
+hosts,T-ad7646,none,False,False,False,,,0.0,2,0.0009479450018261559,no validated candidate
+hosts,T-822d6c,none,False,False,False,,,0.0,0,0.0008615699989604764,no validated candidate
+hosts,T-f25727,none,False,True,False,,,0.0,3,0.0012269840008229949,no validated candidate
+hosts,T-162eb5,none,False,False,False,,,0.0,0,0.0007539420039393008,no validated candidate
+hosts,T-b66ceb,none,False,True,False,,,0.0,3,0.0010452280039316975,no validated candidate
+hosts,T-041998,none,False,False,False,,,0.0,0,0.0008278509994852357,no validated candidate
+hosts,T-b93809,reorder,True,False,True,True,T-b66ceb,0.844,4,0.0009906760024023242,"same key, similarity 0.84"
+hosts,T-9d5d24,none,False,True,False,,,0.0,5,0.0011577679979382083,no validated candidate
+hosts,T-20c4db,none,False,False,False,,,0.0,0,0.0008351639989996329,no validated candidate
+hosts,T-c65007,none,False,False,False,,,0.0,1,0.00101982599881012,no validated candidate
+hosts,T-6db359,paraphrase,True,False,True,True,H-4e66b8,0.086,2,0.0009580340047250502,"same key, similarity 0.09"
+hosts,T-8cb3c2,none,False,True,False,,,0.0,6,0.0012343839989625849,no validated candidate
+hosts,T-c4b42f,none,False,True,False,,,0.0,1,0.0007405840005958453,no validated candidate
+hosts,T-e055f9,none,False,False,False,,,0.0,2,0.000761961993703153,no validated candidate
+hosts,T-8ab699,none,False,False,False,,,0.0,1,0.0007904000012786128,no validated candidate
+hosts,T-6cb8e7,none,False,False,False,,,0.0,2,0.0011778589978348464,no validated candidate
+hosts,T-982639,edit,True,False,True,True,H-c40e9d,0.766,2,0.0013304179956321605,"same key, similarity 0.77"
+hosts,T-12037d,none,False,False,False,,,0.0,1,0.0008714299983694218,no validated candidate
+hosts,T-3ea253,reorder,True,False,True,True,H-2f53d4,0.758,1,0.0009495679987594485,"same key, similarity 0.76"
+hosts,T-f3d655,none,False,True,False,,,0.0,1,0.0013863089989172295,no validated candidate
+hosts,T-5b2363,none,False,True,False,,,0.0,2,0.0009596149975550361,no validated candidate
+hosts,T-94bb42,format,True,False,True,True,H-7fa769,1.0,1,0.0008776629983913153,"same key, similarity 1.00"
+hosts,T-721378,none,False,False,False,,,0.0,1,0.0008997740005725063,no validated candidate
+hosts,T-f9ce63,exact,True,False,True,True,H-5f956d,1.0,2,0.0010893329963437282,"same key, similarity 1.00"
+hosts,T-5a19dc,none,False,False,False,,,0.0,3,0.0008309190016007051,no validated candidate
+hosts,T-50bab3,exact,True,False,True,True,H-fe75b1,1.0,2,0.0009684329997980967,"same key, similarity 1.00"
+hosts,T-4eab84,paraphrase,True,False,True,True,H-80c041,0.109,1,0.001020131996483542,"same key, similarity 0.11"
+hosts,T-0074ac,format,True,False,True,True,H-452cdf,1.0,4,0.0013140510054654442,"same key, similarity 1.00"
+hosts,T-561847,paraphrase,True,False,True,True,T-9d5d24,0.344,4,0.0013040659978287295,"same key, similarity 0.34"
+hosts,T-fce710,edit,True,False,True,True,H-82d974,0.734,1,0.0010731369984569028,"same key, similarity 0.73"
+hosts,T-7923b8,none,False,True,False,,,0.0,2,0.0008247340010711923,no validated candidate
+hosts,T-637644,format,True,False,True,True,T-5a19dc,1.0,4,0.000775291002355516,"same key, similarity 1.00"
+hosts,T-9fec39,exact,True,False,True,True,H-74f1b9,1.0,2,0.0008031879988266155,"same key, similarity 1.00"
+hosts,T-6cf0ad,format,True,False,True,True,T-fce710,1.0,2,0.001002431999950204,"same key, similarity 1.00"
+hosts,T-25305d,none,False,False,False,,,0.0,7,0.0011552069991012104,no validated candidate
+hosts,T-fb1e48,none,False,False,False,,,0.0,0,0.0009221200016327202,no validated candidate
+hosts,T-1b0d7c,edit,True,False,True,True,H-5d6efb,0.727,2,0.0009898210046230815,"same key, similarity 0.73"
+hosts,T-a67983,none,False,False,False,,,0.0,2,0.0009880750003503636,no validated candidate
+configs,T-2e0071,none,False,False,False,,,0.0,0,0.0006950749957468361,no validated candidate
+configs,T-f2bc79,paraphrase,True,False,True,True,T-2e0071,0.266,1,0.0007799960003467277,"same key, similarity 0.27"
+configs,T-ad7646,none,False,False,False,,,0.0,1,0.001556758004880976,no validated candidate
+configs,T-822d6c,none,False,False,False,,,0.0,0,0.0010483619989827275,no validated candidate
+configs,T-f25727,none,False,True,False,,,0.0,3,0.0011510389958857559,no validated candidate
+configs,T-162eb5,none,False,False,False,,,0.0,0,0.0006874379978398792,no validated candidate
+configs,T-b66ceb,none,False,True,False,,,0.0,1,0.0006658369966316968,no validated candidate
+configs,T-041998,none,False,False,False,,,0.0,0,0.00058605799858924,no validated candidate
+configs,T-b93809,reorder,True,False,True,True,T-b66ceb,0.844,3,0.0006736200011800975,"same key, similarity 0.84"
+configs,T-9d5d24,none,False,True,False,,,0.0,4,0.0009716429995023645,no validated candidate
+configs,T-20c4db,none,False,False,False,,,0.0,0,0.0006324510031845421,no validated candidate
+configs,T-c65007,none,False,False,False,,,0.0,0,0.0013184350027586333,no validated candidate
+configs,T-6db359,paraphrase,True,False,True,True,H-4e66b8,0.117,1,0.0009858369958237745,"same key, similarity 0.12"
+configs,T-8cb3c2,none,False,True,False,,,0.0,3,0.001301026000874117,no validated candidate
+configs,T-c4b42f,none,False,True,False,,,0.0,1,0.0008146440013661049,no validated candidate
+configs,T-e055f9,none,False,False,False,,,0.0,1,0.0007042079960228875,no validated candidate
+configs,T-8ab699,none,False,False,False,,,0.0,5,0.0009286400018027052,no validated candidate
+configs,T-6cb8e7,none,False,False,False,,,0.0,1,0.0007953539970912971,no validated candidate
+configs,T-982639,edit,True,False,True,True,H-c40e9d,0.758,2,0.0007296390031115152,"same key, similarity 0.76"
+configs,T-12037d,none,False,False,False,,,0.0,0,0.0006801320050726645,no validated candidate
+configs,T-3ea253,reorder,True,False,True,True,H-2f53d4,0.883,2,0.0012598620014614426,"same key, similarity 0.88"
+configs,T-f3d655,none,False,True,False,,,0.0,3,0.001745971996570006,no validated candidate
+configs,T-5b2363,none,False,True,False,,,0.0,3,0.0010282050061505288,no validated candidate
+configs,T-94bb42,format,True,False,True,True,H-7fa769,1.0,3,0.0008770810018177144,"same key, similarity 1.00"
+configs,T-721378,none,False,False,False,,,0.0,1,0.000812313002825249,no validated candidate
+configs,T-f9ce63,exact,True,False,True,True,H-5f956d,1.0,2,0.0007316680057556368,"same key, similarity 1.00"
+configs,T-5a19dc,none,False,False,False,,,0.0,2,0.0008965190063463524,no validated candidate
+configs,T-50bab3,exact,True,False,True,True,H-fe75b1,1.0,1,0.0007889069966040552,"same key, similarity 1.00"
+configs,T-4eab84,paraphrase,True,False,True,True,H-80c041,0.133,1,0.0008539780028513633,"same key, similarity 0.13"
+configs,T-0074ac,format,True,False,True,True,H-452cdf,1.0,1,0.0009637900002417155,"same key, similarity 1.00"
+configs,T-561847,paraphrase,True,False,True,True,T-9d5d24,0.289,3,0.0016386280040023848,"same key, similarity 0.29"
+configs,T-fce710,edit,True,False,True,True,H-82d974,0.656,1,0.0010287999975844286,"same key, similarity 0.66"
+configs,T-7923b8,none,False,True,False,,,0.0,2,0.0009259720027330332,no validated candidate
+configs,T-637644,format,True,False,True,True,T-5a19dc,1.0,3,0.001374888997816015,"same key, similarity 1.00"
+configs,T-9fec39,exact,True,False,True,True,H-74f1b9,1.0,4,0.0009927310020430014,"same key, similarity 1.00"
+configs,T-6cf0ad,format,True,False,True,True,T-fce710,1.0,2,0.0008742389982216991,"same key, similarity 1.00"
+configs,T-25305d,none,False,False,False,,,0.0,0,0.0006552790000569075,no validated candidate
+configs,T-fb1e48,none,False,False,False,,,0.0,3,0.0009322070036432706,no validated candidate
+configs,T-1b0d7c,edit,True,False,True,True,H-5d6efb,0.68,4,0.0015328890003729612,"same key, similarity 0.68"
+configs,T-a67983,none,False,False,False,,,0.0,2,0.0018610719998832792,no validated candidate
+code,T-2e0071,none,False,False,False,,,0.0,0,0.0011156550026498735,no validated candidate
+code,T-f2bc79,paraphrase,True,False,True,True,T-2e0071,0.234,3,0.0010331459998269565,"same key, similarity 0.23"
+code,T-ad7646,none,False,False,False,,,0.0,5,0.0009453700040467083,no validated candidate
+code,T-822d6c,none,False,False,False,,,0.0,2,0.000808243996289093,no validated candidate
+code,T-f25727,none,False,True,False,,,0.0,1,0.0006568969984073192,no validated candidate
+code,T-162eb5,none,False,False,False,,,0.0,0,0.0008048620002227835,no validated candidate
+code,T-b66ceb,none,False,True,False,,,0.0,1,0.0006972720002522692,no validated candidate
+code,T-041998,none,False,False,False,,,0.0,1,0.0009014769966597669,no validated candidate
+code,T-b93809,reorder,True,False,True,True,T-b66ceb,0.836,2,0.0008593530001235195,"same key, similarity 0.84"
+code,T-9d5d24,none,False,True,False,,,0.0,3,0.0009818090038606897,no validated candidate
+code,T-20c4db,none,False,False,False,,,0.0,4,0.0007984260009834543,no validated candidate
+code,T-c65007,none,False,False,False,,,0.0,0,0.0007216609956230968,no validated candidate
+code,T-6db359,paraphrase,True,False,True,True,H-4e66b8,0.102,2,0.0009080829986487515,"same key, similarity 0.10"
+code,T-8cb3c2,none,False,True,False,,,0.0,4,0.000820665001810994,no validated candidate
+code,T-c4b42f,none,False,True,False,,,0.0,1,0.0008009000011952594,no validated candidate
+code,T-e055f9,none,False,False,False,,,0.0,2,0.0008411790040554479,no validated candidate
+code,T-8ab699,none,False,False,False,,,0.0,0,0.0007723710004938766,no validated candidate
+code,T-6cb8e7,none,False,False,False,,,0.0,2,0.0008796660040388815,no validated candidate
+code,T-982639,edit,True,False,True,True,H-c40e9d,0.695,1,0.0009159080000245012,"same key, similarity 0.70"
+code,T-12037d,none,False,False,False,,,0.0,1,0.0010034379956778139,no validated candidate
+code,T-3ea253,reorder,True,False,True,True,H-2f53d4,0.766,2,0.0009724490009830333,"same key, similarity 0.77"
+code,T-f3d655,none,False,True,False,,,0.0,1,0.00120904700452229,no validated candidate
+code,T-5b2363,none,False,True,False,,,0.0,3,0.0009617239993531257,no validated candidate
+code,T-94bb42,format,True,False,True,True,H-7fa769,1.0,1,0.0007597420044476166,"same key, similarity 1.00"
+code,T-721378,none,False,False,False,,,0.0,3,0.0010850309990928508,no validated candidate
+code,T-f9ce63,exact,True,False,True,True,H-5f956d,1.0,4,0.00122714299504878,"same key, similarity 1.00"
+code,T-5a19dc,none,False,False,False,,,0.0,4,0.0011901769976248033,no validated candidate
+code,T-50bab3,exact,True,False,True,True,H-fe75b1,1.0,1,0.0010530110012041405,"same key, similarity 1.00"
+code,T-4eab84,paraphrase,True,False,True,True,H-80c041,0.133,3,0.0012996699952054769,"same key, similarity 0.13"
+code,T-0074ac,format,True,False,True,True,H-452cdf,1.0,1,0.0010744780011009425,"same key, similarity 1.00"
+code,T-561847,paraphrase,True,False,True,True,T-9d5d24,0.258,1,0.0008177849958883598,"same key, similarity 0.26"
+code,T-fce710,edit,True,False,True,True,H-82d974,0.773,4,0.0010967919952236116,"same key, similarity 0.77"
+code,T-7923b8,none,False,True,False,,,0.0,2,0.000763087002269458,no validated candidate
+code,T-637644,format,True,False,True,True,T-5a19dc,1.0,5,0.000989731001027394,"same key, similarity 1.00"
+code,T-9fec39,exact,True,False,True,True,H-74f1b9,1.0,3,0.0012115470017306507,"same key, similarity 1.00"
+code,T-6cf0ad,format,True,False,True,True,T-fce710,1.0,5,0.0013782280002487823,"same key, similarity 1.00"
+code,T-25305d,none,False,False,False,,,0.0,0,0.0008496330046909861,no validated candidate
+code,T-fb1e48,none,False,False,False,,,0.0,2,0.0007761360029689968,no validated candidate
+code,T-1b0d7c,edit,True,False,True,True,H-5d6efb,0.703,6,0.0011324090010020882,"same key, similarity 0.70"
+code,T-a67983,none,False,False,False,,,0.0,0,0.0008076270023593679,no validated candidate
+threads,T-2e0071,none,False,False,False,,,0.0,0,0.0008900190005078912,no validated candidate
+threads,T-f2bc79,paraphrase,True,False,True,True,T-2e0071,0.367,1,0.0008151100046234205,"same key, similarity 0.37"
+threads,T-ad7646,none,False,False,False,,,0.0,1,0.0009329009990324266,no validated candidate
+threads,T-822d6c,none,False,False,False,,,0.0,0,0.0008552060025976971,no validated candidate
+threads,T-f25727,none,False,True,False,,,0.0,2,0.001095510997402016,no validated candidate
+threads,T-162eb5,none,False,False,False,,,0.0,1,0.0012037409978802316,no validated candidate
+threads,T-b66ceb,none,False,True,False,,,0.0,2,0.0008497809976688586,no validated candidate
+threads,T-041998,none,False,False,False,,,0.0,1,0.0008575110041419975,no validated candidate
+threads,T-b93809,reorder,True,False,True,True,T-b66ceb,0.852,3,0.0008645069974591024,"same key, similarity 0.85"
+threads,T-9d5d24,none,False,True,False,,,0.0,3,0.0011579529964365065,no validated candidate
+threads,T-20c4db,none,False,False,False,,,0.0,1,0.0012462950035114773,no validated candidate
+threads,T-c65007,none,False,False,False,,,0.0,0,0.000983831996563822,no validated candidate
+threads,T-6db359,paraphrase,True,False,True,True,H-4e66b8,0.086,1,0.0010563889954937622,"same key, similarity 0.09"
+threads,T-8cb3c2,none,False,True,False,,,0.0,8,0.0013823670014971867,no validated candidate
+threads,T-c4b42f,none,False,True,False,,,0.0,2,0.0013354109978536144,no validated candidate
+threads,T-e055f9,none,False,False,False,,,0.0,4,0.0012129620008636266,no validated candidate
+threads,T-8ab699,none,False,False,False,,,0.0,0,0.000912600000447128,no validated candidate
+threads,T-6cb8e7,none,False,False,False,,,0.0,2,0.0013666300001204945,no validated candidate
+threads,T-982639,edit,True,False,True,True,H-c40e9d,0.773,1,0.0011236240025027655,"same key, similarity 0.77"
+threads,T-12037d,none,False,False,False,,,0.0,1,0.0010237710012006573,no validated candidate
+threads,T-3ea253,reorder,True,False,True,True,H-2f53d4,0.836,1,0.00083218100189697,"same key, similarity 0.84"
+threads,T-f3d655,none,False,True,False,,,0.0,1,0.0011557980033103377,no validated candidate
+threads,T-5b2363,none,False,True,False,,,0.0,2,0.0009090759995160624,no validated candidate
+threads,T-94bb42,format,True,False,True,True,H-7fa769,1.0,3,0.0009532490003039129,"same key, similarity 1.00"
+threads,T-721378,none,False,False,False,,,0.0,0,0.0008895279970602132,no validated candidate
+threads,T-f9ce63,exact,True,False,True,True,H-5f956d,1.0,3,0.001329771002929192,"same key, similarity 1.00"
+threads,T-5a19dc,none,False,False,False,,,0.0,1,0.0008021800022106618,no validated candidate
+threads,T-50bab3,exact,True,False,True,True,H-fe75b1,1.0,3,0.0014942830021027476,"same key, similarity 1.00"
+threads,T-4eab84,paraphrase,True,False,True,True,H-80c041,0.188,1,0.0009149329998763278,"same key, similarity 0.19"
+threads,T-0074ac,format,True,False,True,True,H-452cdf,1.0,1,0.0011516800004756078,"same key, similarity 1.00"
+threads,T-561847,paraphrase,True,False,True,True,T-9d5d24,0.219,1,0.0010402339976280928,"same key, similarity 0.22"
+threads,T-fce710,edit,True,False,True,True,H-82d974,0.664,2,0.0009127390003413893,"same key, similarity 0.66"
+threads,T-7923b8,none,False,True,False,,,0.0,4,0.0009924179976223968,no validated candidate
+threads,T-637644,format,True,False,True,True,T-5a19dc,1.0,2,0.0007164429989643395,"same key, similarity 1.00"
+threads,T-9fec39,exact,True,False,True,True,H-74f1b9,1.0,2,0.0007820979953976348,"same key, similarity 1.00"
+threads,T-6cf0ad,format,True,False,True,True,T-fce710,1.0,3,0.0015246610055328347,"same key, similarity 1.00"
+threads,T-25305d,none,False,False,False,,,0.0,2,0.001126669994846452,no validated candidate
+threads,T-fb1e48,none,False,False,False,,,0.0,0,0.000968840999121312,no validated candidate
+threads,T-1b0d7c,edit,True,False,True,True,H-5d6efb,0.695,3,0.0011657720024231821,"same key, similarity 0.70"
+threads,T-a67983,none,False,False,False,,,0.0,1,0.0010223999997833744,no validated candidate
+revisions,T-2e0071,none,False,False,False,,,0.0,1,0.0013044039951637387,no validated candidate
+revisions,T-f2bc79,paraphrase,True,False,True,True,T-2e0071,0.266,2,0.0014916449945303611,"same key, similarity 0.27"
+revisions,T-ad7646,none,False,False,False,,,0.0,1,0.0010437420060043223,no validated candidate
+revisions,T-822d6c,none,False,False,False,,,0.0,1,0.0011193110040039755,no validated candidate
+revisions,T-f25727,none,False,True,False,,,0.0,2,0.0009846009998000227,no validated candidate
+revisions,T-162eb5,none,False,False,False,,,0.0,0,0.0007430039986502379,no validated candidate
+revisions,T-b66ceb,none,False,True,False,,,0.0,2,0.0009191159988404252,no validated candidate
+revisions,T-041998,none,False,False,False,,,0.0,1,0.000877669001056347,no validated candidate
+revisions,T-b93809,reorder,True,False,True,True,T-b66ceb,0.844,3,0.0009555750002618879,"same key, similarity 0.84"
+revisions,T-9d5d24,none,False,True,False,,,0.0,4,0.001297488997806795,no validated candidate
+revisions,T-20c4db,none,False,False,False,,,0.0,0,0.0008879919987521134,no validated candidate
+revisions,T-c65007,none,False,False,False,,,0.0,2,0.00114210500032641,no validated candidate
+revisions,T-6db359,paraphrase,True,False,True,True,H-4e66b8,0.086,3,0.0010855169966816902,"same key, similarity 0.09"
+revisions,T-8cb3c2,none,False,True,False,,,0.0,6,0.0012423230000422336,no validated candidate
+revisions,T-c4b42f,none,False,True,False,,,0.0,1,0.0008705120053491555,no validated candidate
+revisions,T-e055f9,none,False,False,False,,,0.0,3,0.001077013999747578,no validated candidate
+revisions,T-8ab699,none,False,False,False,,,0.0,2,0.0011243420012760907,no validated candidate
+revisions,T-6cb8e7,none,False,False,False,,,0.0,2,0.0014411349984584376,no validated candidate
+revisions,T-982639,edit,True,False,True,True,H-c40e9d,0.727,1,0.0009256529956473969,"same key, similarity 0.73"
+revisions,T-12037d,none,False,False,False,,,0.0,2,0.0012705660046776757,no validated candidate
+revisions,T-3ea253,reorder,True,False,True,True,H-2f53d4,0.805,1,0.0009210530042764731,"same key, similarity 0.80"
+revisions,T-f3d655,none,False,True,False,,,0.0,1,0.0011271320036030374,no validated candidate
+revisions,T-5b2363,none,False,True,False,,,0.0,1,0.0010186919971602038,no validated candidate
+revisions,T-94bb42,format,True,False,True,True,H-7fa769,1.0,5,0.0010222350028925575,"same key, similarity 1.00"
+revisions,T-721378,none,False,False,False,,,0.0,0,0.000980550998065155,no validated candidate
+revisions,T-f9ce63,exact,True,False,True,True,H-5f956d,1.0,1,0.0011538370017660782,"same key, similarity 1.00"
+revisions,T-5a19dc,none,False,False,False,,,0.0,5,0.0010926890026894398,no validated candidate
+revisions,T-50bab3,exact,True,False,True,True,H-fe75b1,1.0,2,0.0012339079985395074,"same key, similarity 1.00"
+revisions,T-4eab84,paraphrase,True,False,True,True,H-80c041,0.219,2,0.0012643200025195256,"same key, similarity 0.22"
+revisions,T-0074ac,format,True,False,True,True,H-452cdf,1.0,5,0.0012901520021841861,"same key, similarity 1.00"
+revisions,T-561847,paraphrase,True,False,True,True,T-9d5d24,0.219,1,0.0009309350061812438,"same key, similarity 0.22"
+revisions,T-fce710,edit,True,False,True,True,H-82d974,0.68,1,0.0011722109993570484,"same key, similarity 0.68"
+revisions,T-7923b8,none,False,True,False,,,0.0,5,0.001175277000584174,no validated candidate
+revisions,T-637644,format,True,False,True,True,T-5a19dc,1.0,6,0.0010673810029402375,"same key, similarity 1.00"
+revisions,T-9fec39,exact,True,False,True,True,H-74f1b9,1.0,6,0.0011226450005779043,"same key, similarity 1.00"
+revisions,T-6cf0ad,format,True,False,True,True,T-fce710,1.0,2,0.001134821999585256,"same key, similarity 1.00"
+revisions,T-25305d,none,False,False,False,,,0.0,6,0.0011551190036698245,no validated candidate
+revisions,T-fb1e48,none,False,False,False,,,0.0,0,0.0008936380036175251,no validated candidate
+revisions,T-1b0d7c,edit,True,False,True,True,H-5d6efb,0.688,2,0.001480730999901425,"same key, similarity 0.69"
+revisions,T-a67983,none,False,False,False,,,0.0,2,0.0011161259972141124,no validated candidate
+logs,T-2e0071,none,False,False,False,,,0.0,4,0.0013490630008163862,no validated candidate
+logs,T-f2bc79,paraphrase,True,False,True,True,T-2e0071,0.266,1,0.0010497059993213043,"same key, similarity 0.27"
+logs,T-ad7646,none,False,False,False,,,0.0,1,0.0011290420006844215,no validated candidate
+logs,T-822d6c,none,False,False,False,,,0.0,1,0.0008948739996412769,no validated candidate
+logs,T-f25727,none,False,True,False,,,0.0,2,0.0010362410030211322,no validated candidate
+logs,T-162eb5,none,False,False,False,,,0.0,1,0.0011045779974665493,no validated candidate
+logs,T-b66ceb,none,False,True,False,,,0.0,5,0.0012639019987545907,no validated candidate
+logs,T-041998,none,False,False,False,,,0.0,2,0.001295381000090856,no validated candidate
+logs,T-b93809,reorder,True,False,True,True,T-b66ceb,0.891,6,0.0010452099959366024,"same key, similarity 0.89"
+logs,T-9d5d24,none,False,True,False,,,0.0,3,0.0013903159997425973,no validated candidate
+logs,T-20c4db,none,False,False,False,,,0.0,0,0.0007969970029080287,no validated candidate
+logs,T-c65007,none,False,False,False,,,0.0,0,0.0007839220052119344,no validated candidate
+logs,T-6db359,paraphrase,True,False,True,True,H-4e66b8,0.102,3,0.0011742349961423315,"same key, similarity 0.10"
+logs,T-8cb3c2,none,False,True,False,,,0.0,5,0.0017443870019633323,no validated candidate
+logs,T-c4b42f,none,False,True,False,,,0.0,3,0.0011777800027630292,no validated candidate
+logs,T-e055f9,none,False,False,False,,,0.0,4,0.0013237229941296391,no validated candidate
+logs,T-8ab699,none,False,False,False,,,0.0,0,0.0012718969956040382,no validated candidate
+logs,T-6cb8e7,none,False,False,False,,,0.0,3,0.001197356999909971,no validated candidate
+logs,T-982639,edit,True,False,True,True,H-c40e9d,0.781,1,0.0009831839997787029,"same key, similarity 0.78"
+logs,T-12037d,none,False,False,False,,,0.0,0,0.001439221996406559,no validated candidate
+logs,T-3ea253,reorder,True,False,True,True,H-2f53d4,0.867,7,0.0013840829997207038,"same key, similarity 0.87"
+logs,T-f3d655,none,False,True,False,,,0.0,4,0.0018223549996037036,no validated candidate
+logs,T-5b2363,none,False,True,False,,,0.0,1,0.0013722360017709434,no validated candidate
+logs,T-94bb42,format,True,False,True,True,H-7fa769,1.0,5,0.0014971839991630986,"same key, similarity 1.00"
+logs,T-721378,none,False,False,False,,,0.0,1,0.0012265149998711422,no validated candidate
+logs,T-f9ce63,exact,True,False,True,True,H-5f956d,1.0,2,0.0013603400002466515,"same key, similarity 1.00"
+logs,T-5a19dc,none,False,False,False,,,0.0,3,0.001451178002753295,no validated candidate
+logs,T-50bab3,exact,True,False,True,True,H-fe75b1,1.0,2,0.0014676700011477806,"same key, similarity 1.00"
+logs,T-4eab84,paraphrase,True,False,True,True,H-80c041,0.133,6,0.0019457290036370978,"same key, similarity 0.13"
+logs,T-0074ac,format,True,False,True,True,H-452cdf,1.0,1,0.0011632870009634644,"same key, similarity 1.00"
+logs,T-561847,paraphrase,True,False,True,True,T-9d5d24,0.219,3,0.0016327139965142123,"same key, similarity 0.22"
+logs,T-fce710,edit,True,False,True,True,H-82d974,0.75,3,0.0016462630010209978,"same key, similarity 0.75"
+logs,T-7923b8,none,False,True,False,,,0.0,6,0.0017790119964047335,no validated candidate
+logs,T-637644,format,True,False,True,True,T-5a19dc,1.0,4,0.0013410450046649203,"same key, similarity 1.00"
+logs,T-9fec39,exact,True,False,True,True,H-74f1b9,1.0,2,0.0012202289944980294,"same key, similarity 1.00"
+logs,T-6cf0ad,format,True,False,True,True,T-fce710,1.0,4,0.0015288260037777945,"same key, similarity 1.00"
+logs,T-25305d,none,False,False,False,,,0.0,1,0.001305173005675897,no validated candidate
+logs,T-fb1e48,none,False,False,False,,,0.0,0,0.0015344640050898306,no validated candidate
+logs,T-1b0d7c,edit,True,False,True,True,H-5d6efb,0.781,5,0.0017599939965293743,"same key, similarity 0.78"
+logs,T-a67983,none,False,False,False,,,0.0,0,0.001686241004790645,no validated candidate

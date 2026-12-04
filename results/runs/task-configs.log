@@ -1,0 +1,40 @@
+task      configs  T-b06652 PASS req=0  tools=0  in_tok=0      0.0s (reused H-c7a17f)
+task      configs  T-1344eb PASS req=13 tools=12 in_tok=43338  8.9s
+task      configs  T-025f77 PASS req=0  tools=0  in_tok=0      0.0s (reused T-b06652)
+task      configs  T-4885f6 PASS req=0  tools=0  in_tok=0      0.0s (reused T-1344eb)
+task      configs  T-c78125 PASS req=0  tools=0  in_tok=0      0.0s (reused H-fb9dfe)
+task      configs  T-d5fe01 PASS req=8  tools=7  in_tok=19361  4.8s
+task      configs  T-602bce PASS req=15 tools=14 in_tok=104133 16.2s
+task      configs  T-7032ce PASS req=0  tools=0  in_tok=0      0.0s (reused H-f59756)
+task      configs  T-807878 FAIL req=22 tools=21 in_tok=177317 27.0s
+task      configs  T-f8c0a6 PASS req=0  tools=0  in_tok=0      0.0s (reused H-fb9dfe)
+task      configs  T-d4ea63 PASS req=8  tools=7  in_tok=18594  5.1s
+task      configs  T-bcf9d7 PASS req=0  tools=0  in_tok=0      0.0s (reused H-f59756)
+task      configs  T-465e19 PASS req=12 tools=11 in_tok=34978  8.1s
+task      configs  T-60d48f PASS req=0  tools=0  in_tok=0      0.0s (reused H-6656e6)
+task      configs  T-e05098 PASS req=9  tools=8  in_tok=25579  5.9s
+task      configs  T-beba7b PASS req=0  tools=0  in_tok=0      0.0s (reused T-465e19)
+task      configs  T-30cdd8 PASS req=11 tools=10 in_tok=25542  6.5s
+task      configs  T-719330 PASS req=13 tools=12 in_tok=72447  8.9s
+task      configs  T-d4fd9f FAIL req=17 tools=16 in_tok=97850  16.0s
+task      configs  T-d5fd9a PASS req=0  tools=0  in_tok=0      0.0s (reused H-a4881a)
+task      configs  T-ae17b2 PASS req=9  tools=8  in_tok=22674  5.8s
+task      configs  T-c90444 PASS req=9  tools=8  in_tok=21358  6.3s
+task      configs  T-70e53b PASS req=8  tools=7  in_tok=18587  5.1s
+task      configs  T-6953a1 PASS req=0  tools=0  in_tok=0      0.0s (reused H-b560b9)
+task      configs  T-4e3a65 PASS req=14 tools=13 in_tok=69731  11.5s
+task      configs  T-80df25 PASS req=0  tools=0  in_tok=0      0.0s (reused H-04f2bb)
+task      configs  T-d88207 PASS req=12 tools=11 in_tok=36908  6.9s
+task      configs  T-59e09a PASS req=0  tools=0  in_tok=0      0.0s (reused H-4edac8)
+task      configs  T-ddcf28 PASS req=8  tools=7  in_tok=18812  4.3s
+task      configs  T-88915f PASS req=0  tools=0  in_tok=0      0.0s (reused H-e1d3f9)
+task      configs  T-9ebcf4 PASS req=9  tools=8  in_tok=48934  5.6s
+task      configs  T-a28c93 PASS req=14 tools=13 in_tok=61385  11.0s
+task      configs  T-e018e4 PASS req=0  tools=0  in_tok=0      0.0s (reused T-602bce)
+task      configs  T-74abbb PASS req=14 tools=13 in_tok=83799  29.1s
+task      configs  T-4bd198 PASS req=20 tools=19 in_tok=158413 15.8s
+task      configs  T-5f88f6 PASS req=8  tools=7  in_tok=18780  4.6s
+task      configs  T-5b605d PASS req=8  tools=7  in_tok=17057  5.5s
+task      configs  T-42ad9c PASS req=0  tools=0  in_tok=0      0.0s (reused T-d5fd9a)
+task      configs  T-f2d761 PASS req=10 tools=9  in_tok=92450  31.9s
+task      configs  T-02f34f PASS req=22 tools=21 in_tok=154639 23.8s

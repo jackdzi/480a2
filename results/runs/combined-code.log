@@ -1,0 +1,40 @@
+combined  code     T-1429da PASS req=8  tools=7  in_tok=29717  5.1s
+combined  code     T-b372a7 PASS req=15 tools=14 in_tok=178362 11.3s
+combined  code     T-2a13d0 PASS req=8  tools=7  in_tok=61256  7.4s
+combined  code     T-17d305 PASS req=10 tools=9  in_tok=32729  7.5s
+combined  code     T-b94ebe PASS req=0  tools=0  in_tok=0      0.0s (reused T-17d305)
+combined  code     T-168a7a PASS req=13 tools=12 in_tok=145022 11.7s
+combined  code     T-b1fec3 PASS req=10 tools=9  in_tok=31121  6.4s
+combined  code     T-2f07ad PASS req=10 tools=9  in_tok=37089  6.6s
+combined  code     T-623e9a PASS req=8  tools=7  in_tok=61227  5.0s
+combined  code     T-504956 PASS req=0  tools=0  in_tok=0      0.0s (reused H-5821b0)
+combined  code     T-67e8ef PASS req=0  tools=0  in_tok=0      0.0s (reused T-623e9a)
+combined  code     T-47d145 PASS req=0  tools=0  in_tok=0      0.0s (reused T-623e9a)
+combined  code     T-186fdd PASS req=0  tools=0  in_tok=0      0.0s (reused H-29fa1f)
+combined  code     T-735ebe PASS req=10 tools=9  in_tok=59931  7.1s
+combined  code     T-82ed4d PASS req=9  tools=8  in_tok=29125  5.5s
+combined  code     T-b8dc49 PASS req=11 tools=10 in_tok=34763  5.9s
+combined  code     T-b33f7d PASS req=8  tools=7  in_tok=27644  4.5s
+combined  code     T-596542 PASS req=0  tools=0  in_tok=0      0.0s (reused H-d1fd9c)
+combined  code     T-20b8da PASS req=9  tools=8  in_tok=29405  5.3s
+combined  code     T-24ca74 PASS req=11 tools=10 in_tok=45347  8.1s
+combined  code     T-694290 PASS req=0  tools=0  in_tok=0      0.0s (reused H-3c75d3)
+combined  code     T-2a8e03 PASS req=0  tools=0  in_tok=0      0.0s (reused H-cb9c70)
+combined  code     T-40e640 PASS req=0  tools=0  in_tok=0      0.0s (reused H-fa7dbc)
+combined  code     T-a77ba4 PASS req=7  tools=6  in_tok=15040  4.4s
+combined  code     T-767d34 PASS req=10 tools=9  in_tok=43890  8.1s
+combined  code     T-8603c5 PASS req=17 tools=16 in_tok=99867  14.4s
+combined  code     T-05709f PASS req=0  tools=0  in_tok=0      0.0s (reused H-56a90b)
+combined  code     T-000968 PASS req=9  tools=8  in_tok=37315  5.9s
+combined  code     T-a39638 PASS req=8  tools=7  in_tok=20674  5.3s
+combined  code     T-63763b PASS req=0  tools=0  in_tok=0      0.0s (reused H-4c2c00)
+combined  code     T-ba6f97 PASS req=7  tools=6  in_tok=18068  5.3s
+combined  code     T-6425f7 PASS req=0  tools=0  in_tok=0      0.0s (reused H-bc0de5)
+combined  code     T-adbd49 PASS req=0  tools=0  in_tok=0      0.0s (reused H-07be33)
+combined  code     T-6e2474 PASS req=0  tools=0  in_tok=0      0.0s (reused T-05709f)
+combined  code     T-4bac3d PASS req=7  tools=6  in_tok=18116  4.7s
+combined  code     T-3747fb PASS req=10 tools=9  in_tok=26384  6.1s
+combined  code     T-56d811 PASS req=11 tools=10 in_tok=42222  7.0s
+combined  code     T-d53425 PASS req=0  tools=0  in_tok=0      0.0s (reused H-d1fd9c)
+combined  code     T-b1b84a PASS req=0  tools=0  in_tok=0      0.0s (reused H-7bfcd8)
+combined  code     T-1b6a95 PASS req=10 tools=9  in_tok=40394  7.6s

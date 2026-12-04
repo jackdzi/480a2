@@ -1,0 +1,70 @@
+task      tickets  T-c24ed9 FAIL req=9  tools=8  in_tok=124808 6.5s
+task      tickets  T-a1baca PASS req=0  tools=0  in_tok=0      0.0s (reused H-34d4de)
+task      tickets  T-53f313 PASS req=9  tools=8  in_tok=34771  5.7s
+task      tickets  T-f7c48c PASS req=12 tools=11 in_tok=48580  8.7s
+task      tickets  T-295009 PASS req=11 tools=10 in_tok=181041 9.4s
+task      tickets  T-27a7f4 FAIL req=10 tools=9  in_tok=123162 7.5s
+task      tickets  T-4d016b PASS req=11 tools=10 in_tok=54716  9.0s
+task      tickets  T-c4a890 PASS req=10 tools=9  in_tok=37300  5.8s
+task      tickets  T-1cb53c PASS req=0  tools=0  in_tok=0      0.0s (reused H-6e0858)
+task      tickets  T-a4f2cd PASS req=10 tools=9  in_tok=47004  8.8s
+task      tickets  T-17ccf4 PASS req=0  tools=0  in_tok=0      0.0s (reused H-63f6c4)
+task      tickets  T-879895 FAIL req=9  tools=8  in_tok=122744 6.5s
+task      tickets  T-e65487 PASS req=13 tools=12 in_tok=54568  8.2s
+task      tickets  T-552742 PASS req=8  tools=7  in_tok=35257  5.5s
+task      tickets  T-dd28f0 PASS req=10 tools=9  in_tok=173723 6.8s
+task      tickets  T-bcf21d PASS req=22 tools=21 in_tok=193726 19.4s
+task      tickets  T-ba3d95 PASS req=0  tools=0  in_tok=0      0.0s (reused H-16db84)
+task      tickets  T-60a009 PASS req=0  tools=0  in_tok=0      0.0s (reused H-f5a5c8)
+task      tickets  T-45f943 PASS req=17 tools=16 in_tok=343888 13.7s
+task      tickets  T-f72345 PASS req=0  tools=0  in_tok=0      0.0s (reused H-769322)
+task      tickets  T-1fa375 PASS req=12 tools=11 in_tok=50475  8.0s
+task      tickets  T-4f1c1a PASS req=9  tools=8  in_tok=35816  5.9s
+task      tickets  T-bbf2cf PASS req=13 tools=12 in_tok=241599 10.5s
+task      tickets  T-aeb269 PASS req=9  tools=8  in_tok=33873  6.7s
+task      tickets  T-209a4b PASS req=12 tools=11 in_tok=154335 10.2s
+task      tickets  T-9cd44e PASS req=0  tools=0  in_tok=0      0.0s (reused H-2ce382)
+task      tickets  T-fc2c7e PASS req=0  tools=0  in_tok=0      0.0s (reused T-e65487)
+task      tickets  T-acca64 PASS req=9  tools=8  in_tok=142400 6.9s
+task      tickets  T-456ba1 PASS req=11 tools=10 in_tok=250269 7.7s
+task      tickets  T-b28262 PASS req=9  tools=8  in_tok=34761  6.0s
+task      tickets  T-8bec2c PASS req=0  tools=0  in_tok=0      0.0s (reused H-5d4900)
+task      tickets  T-e08d15 FAIL req=9  tools=8  in_tok=37226  6.7s
+task      tickets  T-602e5f FAIL req=11 tools=10 in_tok=127243 8.4s
+task      tickets  T-c93af1 PASS req=12 tools=11 in_tok=54855  10.1s
+task      tickets  T-e0a3e1 PASS req=0  tools=0  in_tok=0      0.0s (reused H-34814c)
+task      tickets  T-36c0c9 PASS req=10 tools=9  in_tok=39954  8.0s
+task      tickets  T-7d829b PASS req=8  tools=7  in_tok=25409  5.6s
+task      tickets  T-69368e PASS req=13 tools=12 in_tok=56747  10.5s
+task      tickets  T-7339af PASS req=7  tools=6  in_tok=20833  5.0s
+task      tickets  T-c43cb9 PASS req=16 tools=15 in_tok=312031 12.9s
+task      tickets  T-f0e6c2 PASS req=0  tools=0  in_tok=0      0.0s (reused H-06ce87)
+task      tickets  T-6253a7 PASS req=0  tools=0  in_tok=0      0.0s (reused H-f5a5c8)
+task      tickets  T-9d421c PASS req=11 tools=10 in_tok=41860  7.9s
+task      tickets  T-06c521 PASS req=9  tools=8  in_tok=32977  6.4s
+task      tickets  T-c6a58e PASS req=10 tools=9  in_tok=52888  7.5s
+task      tickets  T-a9fb53 PASS req=0  tools=0  in_tok=0      0.0s (reused T-c43cb9)
+task      tickets  T-532a00 PASS req=9  tools=8  in_tok=28984  6.9s
+task      tickets  T-dc8024 PASS req=24 tools=23 in_tok=509055 17.8s
+task      tickets  T-f6a4f5 PASS req=0  tools=0  in_tok=0      0.0s (reused H-0339bd)
+task      tickets  T-375e96 PASS req=14 tools=13 in_tok=66373  9.8s
+task      tickets  T-25beb8 PASS req=10 tools=9  in_tok=45656  7.6s
+task      tickets  T-0ab662 PASS req=0  tools=0  in_tok=0      0.0s (reused H-769322)
+task      tickets  T-11a343 FAIL req=9  tools=8  in_tok=114083 6.7s
+task      tickets  T-7f3cdb PASS req=9  tools=8  in_tok=35608  6.1s
+task      tickets  T-f6f237 PASS req=0  tools=0  in_tok=0      0.0s (reused H-e38c47)
+task      tickets  T-30e2a0 PASS req=0  tools=0  in_tok=0      0.0s (reused H-b33c00)
+task      tickets  T-e01fd5 PASS req=24 tools=23 in_tok=177188 21.7s
+task      tickets  T-07ab1c PASS req=13 tools=12 in_tok=164274 10.0s
+task      tickets  T-dec940 FAIL req=9  tools=8  in_tok=41182  5.3s
+task      tickets  T-efeb68 PASS req=8  tools=7  in_tok=24918  20.5s
+task      tickets  T-42b514 PASS req=0  tools=0  in_tok=0      0.0s (reused H-d90331)
+task      tickets  T-2230de PASS req=7  tools=6  in_tok=20882  5.5s
+task      tickets  T-58d177 PASS req=10 tools=9  in_tok=39369  10.5s
+task      tickets  T-5c1bf8 PASS req=10 tools=9  in_tok=41944  27.6s
+task      tickets  T-82d371 PASS req=8  tools=7  in_tok=25437  10.1s
+task      tickets  T-71e7d2 PASS req=10 tools=9  in_tok=44928  12.2s
+task      tickets  T-dd6c39 PASS req=8  tools=7  in_tok=109111 21.1s
+task      tickets  T-46da16 PASS req=0  tools=0  in_tok=0      0.0s (reused H-88fa3b)
+task      tickets  T-e3ca21 PASS req=0  tools=0  in_tok=0      0.0s (reused H-13ad39)
+task      tickets  T-d2c754 FAIL req=4  tools=4  in_tok=9017   32.4s ERROR RemoteDisconnected: Remote end closed connection without response

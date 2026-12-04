@@ -1,0 +1,40 @@
+task      code     T-1429da PASS req=20 tools=19 in_tok=207748 13.6s
+task      code     T-b372a7 PASS req=17 tools=16 in_tok=136081 11.6s
+task      code     T-2a13d0 PASS req=8  tools=7  in_tok=29016  4.4s
+task      code     T-17d305 PASS req=10 tools=9  in_tok=29961  6.3s
+task      code     T-b94ebe PASS req=0  tools=0  in_tok=0      0.0s (reused T-17d305)
+task      code     T-168a7a PASS req=13 tools=12 in_tok=79033  13.2s
+task      code     T-b1fec3 PASS req=17 tools=16 in_tok=116401 13.7s
+task      code     T-2f07ad PASS req=13 tools=12 in_tok=35624  8.3s
+task      code     T-623e9a PASS req=9  tools=8  in_tok=31259  5.9s
+task      code     T-504956 PASS req=0  tools=0  in_tok=0      0.0s (reused H-5821b0)
+task      code     T-67e8ef PASS req=0  tools=0  in_tok=0      0.0s (reused T-623e9a)
+task      code     T-47d145 PASS req=0  tools=0  in_tok=0      0.0s (reused T-623e9a)
+task      code     T-186fdd PASS req=0  tools=0  in_tok=0      0.0s (reused H-29fa1f)
+task      code     T-735ebe PASS req=8  tools=7  in_tok=61262  5.3s
+task      code     T-82ed4d PASS req=8  tools=7  in_tok=20983  4.2s
+task      code     T-b8dc49 PASS req=11 tools=10 in_tok=101987 8.5s
+task      code     T-b33f7d PASS req=14 tools=13 in_tok=75352  8.0s
+task      code     T-596542 PASS req=0  tools=0  in_tok=0      0.0s (reused H-d1fd9c)
+task      code     T-20b8da PASS req=8  tools=7  in_tok=26168  4.7s
+task      code     T-24ca74 PASS req=20 tools=19 in_tok=115263 14.6s
+task      code     T-694290 PASS req=0  tools=0  in_tok=0      0.0s (reused H-3c75d3)
+task      code     T-2a8e03 PASS req=0  tools=0  in_tok=0      0.0s (reused H-cb9c70)
+task      code     T-40e640 PASS req=0  tools=0  in_tok=0      0.0s (reused H-fa7dbc)
+task      code     T-a77ba4 PASS req=10 tools=9  in_tok=35738  6.8s
+task      code     T-767d34 PASS req=13 tools=12 in_tok=82079  8.4s
+task      code     T-8603c5 PASS req=19 tools=18 in_tok=292219 12.4s
+task      code     T-05709f PASS req=0  tools=0  in_tok=0      0.0s (reused H-56a90b)
+task      code     T-000968 PASS req=8  tools=7  in_tok=27931  4.8s
+task      code     T-a39638 PASS req=8  tools=7  in_tok=61114  5.2s
+task      code     T-63763b PASS req=0  tools=0  in_tok=0      0.0s (reused H-4c2c00)
+task      code     T-ba6f97 PASS req=7  tools=6  in_tok=18067  4.4s
+task      code     T-6425f7 PASS req=0  tools=0  in_tok=0      0.0s (reused H-bc0de5)
+task      code     T-adbd49 PASS req=0  tools=0  in_tok=0      0.0s (reused H-07be33)
+task      code     T-6e2474 PASS req=0  tools=0  in_tok=0      0.0s (reused T-05709f)
+task      code     T-4bac3d PASS req=8  tools=7  in_tok=61165  5.9s
+task      code     T-3747fb PASS req=9  tools=8  in_tok=22523  10.6s
+task      code     T-56d811 PASS req=8  tools=7  in_tok=29577  5.7s
+task      code     T-d53425 PASS req=0  tools=0  in_tok=0      0.0s (reused H-d1fd9c)
+task      code     T-b1b84a PASS req=0  tools=0  in_tok=0      0.0s (reused H-7bfcd8)
+task      code     T-1b6a95 PASS req=11 tools=10 in_tok=43302  8.0s

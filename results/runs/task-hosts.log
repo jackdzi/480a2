@@ -1,0 +1,40 @@
+task      hosts    T-f79c5b PASS req=12 tools=11 in_tok=38752  7.9s
+task      hosts    T-cfd279 PASS req=11 tools=10 in_tok=81649  8.2s
+task      hosts    T-25de18 PASS req=0  tools=0  in_tok=0      0.0s (reused H-8d4acb)
+task      hosts    T-9ad237 PASS req=9  tools=8  in_tok=69279  6.8s
+task      hosts    T-bae5fa PASS req=8  tools=7  in_tok=28684  4.1s
+task      hosts    T-5376d5 PASS req=0  tools=0  in_tok=0      0.0s (reused T-f79c5b)
+task      hosts    T-60abc6 PASS req=8  tools=7  in_tok=20823  5.4s
+task      hosts    T-d92c2b PASS req=0  tools=0  in_tok=0      0.0s (reused H-b16f14)
+task      hosts    T-45d76f PASS req=12 tools=11 in_tok=39573  8.1s
+task      hosts    T-c19bf7 PASS req=0  tools=0  in_tok=0      0.0s (reused T-cfd279)
+task      hosts    T-717bc2 PASS req=9  tools=8  in_tok=28802  5.0s
+task      hosts    T-d97997 PASS req=8  tools=7  in_tok=22744  5.3s
+task      hosts    T-0e0f58 PASS req=0  tools=0  in_tok=0      0.0s (reused H-28609f)
+task      hosts    T-c551ee PASS req=0  tools=0  in_tok=0      0.0s (reused H-219cd0)
+task      hosts    T-768a1f PASS req=11 tools=10 in_tok=38940  7.6s
+task      hosts    T-ee8b1b PASS req=0  tools=0  in_tok=0      0.0s (reused H-199ee4)
+task      hosts    T-157012 PASS req=0  tools=0  in_tok=0      0.0s (reused H-e546cb)
+task      hosts    T-f07ff3 PASS req=0  tools=0  in_tok=0      0.0s (reused H-b16f14)
+task      hosts    T-aac3f1 PASS req=11 tools=10 in_tok=39549  8.1s
+task      hosts    T-36df4f PASS req=10 tools=9  in_tok=85964  7.1s
+task      hosts    T-f3006c PASS req=0  tools=0  in_tok=0      0.0s (reused H-de0b00)
+task      hosts    T-d76c8c PASS req=0  tools=0  in_tok=0      0.0s (reused T-9ad237)
+task      hosts    T-dda31a PASS req=12 tools=11 in_tok=37351  6.7s
+task      hosts    T-5698b8 PASS req=0  tools=0  in_tok=0      0.0s (reused H-bc55d9)
+task      hosts    T-46ddac PASS req=10 tools=9  in_tok=31621  6.3s
+task      hosts    T-c5639a PASS req=0  tools=0  in_tok=0      0.0s (reused H-6d9b75)
+task      hosts    T-2eb3dc PASS req=0  tools=0  in_tok=0      0.0s (reused H-de0b00)
+task      hosts    T-fe80c0 PASS req=0  tools=0  in_tok=0      0.0s (reused H-8788f0)
+task      hosts    T-1b5f82 PASS req=8  tools=7  in_tok=26404  5.1s
+task      hosts    T-ccb59d PASS req=8  tools=7  in_tok=28071  5.6s
+task      hosts    T-60814c PASS req=9  tools=8  in_tok=25513  6.1s
+task      hosts    T-994931 PASS req=9  tools=8  in_tok=24332  6.8s
+task      hosts    T-dc7ecb PASS req=0  tools=0  in_tok=0      0.0s (reused H-762bbf)
+task      hosts    T-cfb8d8 PASS req=8  tools=7  in_tok=21020  4.7s
+task      hosts    T-b9760a PASS req=12 tools=11 in_tok=60808  7.1s
+task      hosts    T-89e600 PASS req=11 tools=10 in_tok=35972  6.6s
+task      hosts    T-ab4ae0 PASS req=9  tools=8  in_tok=23895  5.1s
+task      hosts    T-39924d PASS req=14 tools=13 in_tok=47789  9.3s
+task      hosts    T-e7ccd6 PASS req=10 tools=9  in_tok=31697  7.9s
+task      hosts    T-3d7da6 PASS req=16 tools=15 in_tok=66564  10.1s

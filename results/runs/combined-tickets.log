@@ -1,0 +1,70 @@
+combined  tickets  T-c24ed9 FAIL req=10 tools=9  in_tok=121836 9.0s
+combined  tickets  T-a1baca PASS req=0  tools=0  in_tok=0      0.0s (reused H-34d4de)
+combined  tickets  T-53f313 PASS req=17 tools=16 in_tok=372738 16.7s
+combined  tickets  T-f7c48c PASS req=9  tools=8  in_tok=110477 7.9s
+combined  tickets  T-295009 FAIL req=7  tools=6  in_tok=20866  4.7s
+combined  tickets  T-27a7f4 PASS req=12 tools=11 in_tok=50463  9.5s
+combined  tickets  T-4d016b PASS req=11 tools=10 in_tok=44310  7.1s
+combined  tickets  T-c4a890 PASS req=0  tools=0  in_tok=0      0.0s (reused T-27a7f4)
+combined  tickets  T-1cb53c PASS req=0  tools=0  in_tok=0      0.0s (reused H-6e0858)
+combined  tickets  T-a4f2cd FAIL req=9  tools=8  in_tok=114025 7.2s
+combined  tickets  T-17ccf4 PASS req=0  tools=0  in_tok=0      0.0s (reused H-63f6c4)
+combined  tickets  T-879895 PASS req=11 tools=10 in_tok=42432  8.1s
+combined  tickets  T-e65487 PASS req=12 tools=11 in_tok=48914  7.7s
+combined  tickets  T-552742 PASS req=8  tools=7  in_tok=30755  6.3s
+combined  tickets  T-dd28f0 PASS req=27 tools=26 in_tok=697622 25.6s
+combined  tickets  T-bcf21d FAIL req=11 tools=10 in_tok=54833  8.7s
+combined  tickets  T-ba3d95 PASS req=0  tools=0  in_tok=0      0.0s (reused H-16db84)
+combined  tickets  T-60a009 PASS req=0  tools=0  in_tok=0      0.0s (reused H-f5a5c8)
+combined  tickets  T-45f943 PASS req=13 tools=12 in_tok=185612 11.3s
+combined  tickets  T-f72345 PASS req=0  tools=0  in_tok=0      0.0s (reused H-769322)
+combined  tickets  T-1fa375 PASS req=13 tools=12 in_tok=65878  10.6s
+combined  tickets  T-4f1c1a PASS req=7  tools=6  in_tok=20897  5.5s
+combined  tickets  T-bbf2cf PASS req=9  tools=8  in_tok=141431 7.6s
+combined  tickets  T-aeb269 PASS req=9  tools=8  in_tok=35594  7.1s
+combined  tickets  T-209a4b PASS req=7  tools=6  in_tok=20897  4.9s
+combined  tickets  T-9cd44e PASS req=0  tools=0  in_tok=0      0.0s (reused H-2ce382)
+combined  tickets  T-fc2c7e PASS req=0  tools=0  in_tok=0      0.0s (reused T-e65487)
+combined  tickets  T-acca64 PASS req=8  tools=7  in_tok=26514  5.8s
+combined  tickets  T-456ba1 FAIL req=14 tools=13 in_tok=82058  11.2s
+combined  tickets  T-b28262 PASS req=11 tools=10 in_tok=149303 8.4s
+combined  tickets  T-8bec2c PASS req=0  tools=0  in_tok=0      0.0s (reused H-5d4900)
+combined  tickets  T-e08d15 PASS req=13 tools=12 in_tok=61492  10.1s
+combined  tickets  T-602e5f PASS req=9  tools=8  in_tok=33704  5.7s
+combined  tickets  T-c93af1 PASS req=9  tools=8  in_tok=35422  7.5s
+combined  tickets  T-e0a3e1 PASS req=0  tools=0  in_tok=0      0.0s (reused H-34814c)
+combined  tickets  T-36c0c9 PASS req=0  tools=0  in_tok=0      0.0s (reused T-879895)
+combined  tickets  T-7d829b PASS req=14 tools=13 in_tok=146192 12.1s
+combined  tickets  T-69368e PASS req=12 tools=11 in_tok=71125  10.0s
+combined  tickets  T-7339af PASS req=9  tools=8  in_tok=30576  5.9s
+combined  tickets  T-c43cb9 PASS req=12 tools=11 in_tok=165359 9.9s
+combined  tickets  T-f0e6c2 PASS req=0  tools=0  in_tok=0      0.0s (reused H-06ce87)
+combined  tickets  T-6253a7 PASS req=0  tools=0  in_tok=0      0.0s (reused H-f5a5c8)
+combined  tickets  T-9d421c PASS req=10 tools=9  in_tok=40558  7.7s
+combined  tickets  T-06c521 PASS req=9  tools=8  in_tok=29026  6.3s
+combined  tickets  T-c6a58e PASS req=10 tools=9  in_tok=37225  7.2s
+combined  tickets  T-a9fb53 PASS req=0  tools=0  in_tok=0      0.0s (reused T-c43cb9)
+combined  tickets  T-532a00 PASS req=14 tools=13 in_tok=66215  10.5s
+combined  tickets  T-dc8024 PASS req=12 tools=11 in_tok=47338  9.0s
+combined  tickets  T-f6a4f5 PASS req=0  tools=0  in_tok=0      0.0s (reused H-0339bd)
+combined  tickets  T-375e96 FAIL req=11 tools=10 in_tok=129156 9.1s
+combined  tickets  T-25beb8 PASS req=10 tools=9  in_tok=51012  7.7s
+combined  tickets  T-0ab662 PASS req=0  tools=0  in_tok=0      0.0s (reused H-769322)
+combined  tickets  T-11a343 PASS req=17 tools=16 in_tok=371818 17.0s
+combined  tickets  T-7f3cdb PASS req=7  tools=6  in_tok=21555  5.1s
+combined  tickets  T-f6f237 PASS req=0  tools=0  in_tok=0      0.0s (reused H-e38c47)
+combined  tickets  T-30e2a0 PASS req=0  tools=0  in_tok=0      0.0s (reused H-b33c00)
+combined  tickets  T-e01fd5 PASS req=18 tools=17 in_tok=338139 17.8s
+combined  tickets  T-07ab1c PASS req=9  tools=8  in_tok=34737  7.2s
+combined  tickets  T-dec940 PASS req=12 tools=11 in_tok=52284  18.8s
+combined  tickets  T-efeb68 PASS req=8  tools=7  in_tok=109487 12.5s
+combined  tickets  T-42b514 PASS req=0  tools=0  in_tok=0      0.0s (reused H-d90331)
+combined  tickets  T-2230de PASS req=7  tools=6  in_tok=20882  10.0s
+combined  tickets  T-58d177 PASS req=8  tools=7  in_tok=34944  10.5s
+combined  tickets  T-5c1bf8 PASS req=10 tools=9  in_tok=38199  28.3s
+combined  tickets  T-82d371 PASS req=8  tools=7  in_tok=25456  5.2s
+combined  tickets  T-71e7d2 PASS req=11 tools=10 in_tok=177102 29.0s
+combined  tickets  T-dd6c39 FAIL req=5  tools=5  in_tok=12908  33.2s ERROR RemoteDisconnected: Remote end closed connection without response
+combined  tickets  T-46da16 PASS req=0  tools=0  in_tok=0      0.0s (reused H-88fa3b)
+combined  tickets  T-e3ca21 PASS req=0  tools=0  in_tok=0      0.0s (reused H-13ad39)
+combined  tickets  T-d2c754 PASS req=8  tools=7  in_tok=25428  11.0s
