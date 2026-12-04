@@ -12,3 +12,11 @@ results/runs/work/
 assignment2/Assignment_2_480_580_Fall2026.pdf
 results/smoke/
 results/smoke2/
+# LaTeX build files
+report/*.aux
+report/*.log
+report/*.fls
+report/*.fdb_latexmk
+report/*.synctex.gz
+report/*.out
+report/*.toc
